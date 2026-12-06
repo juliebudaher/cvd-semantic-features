@@ -1,0 +1,55 @@
+patient,outcome,representation,prob,rank,feature,value,shap,n_features
+High-risk patient (CVD present),1,R1 Raw,0.8483059406280518,1,ap_hi,140.0,0.832442581653595,11
+High-risk patient (CVD present),1,R1 Raw,0.8483059406280518,2,cholesterol,3.0,0.5127881169319153,11
+High-risk patient (CVD present),1,R1 Raw,0.8483059406280518,3,weight,113.0,0.2829153537750244,11
+High-risk patient (CVD present),1,R1 Raw,0.8483059406280518,4,alco,1.0,-0.12458562850952148,11
+High-risk patient (CVD present),1,R1 Raw,0.8483059406280518,5,ap_lo,90.0,0.11007309705018997,11
+High-risk patient (CVD present),1,R1 Raw,0.8483059406280518,6,active,0.0,0.0896669402718544,11
+High-risk patient (CVD present),1,R1 Raw,0.8483059406280518,7,smoke,1.0,-0.04790947213768959,11
+High-risk patient (CVD present),1,R1 Raw,0.8483059406280518,8,age,59.17316906228611,0.043278031051158905,11
+High-risk patient (CVD present),1,R1 Raw,0.8483059406280518,9,gluc,2.0,0.02491144649684429,11
+High-risk patient (CVD present),1,R1 Raw,0.8483059406280518,10,height,168.0,0.013012444600462914,11
+High-risk patient (CVD present),1,R1 Raw,0.8483059406280518,11,gender,1.0,0.004636961966753006,11
+High-risk patient (CVD present),1,R2 Semantic,0.9032566547393799,1,csri,0.95,1.3555989265441895,7
+High-risk patient (CVD present),1,R2 Semantic,0.9032566547393799,2,bp_cat,3.0,0.911876916885376,7
+High-risk patient (CVD present),1,R2 Semantic,0.9032566547393799,3,lifestyle_risk,3.0,-0.24981796741485596,7
+High-risk patient (CVD present),1,R2 Semantic,0.9032566547393799,4,metabolic_risk,3.0,0.12383553385734558,7
+High-risk patient (CVD present),1,R2 Semantic,0.9032566547393799,5,age_risk,2.0,0.10354522615671158,7
+High-risk patient (CVD present),1,R2 Semantic,0.9032566547393799,6,gender,1.0,0.022608814761042595,7
+High-risk patient (CVD present),1,R2 Semantic,0.9032566547393799,7,bmi_cat,3.0,-0.013146767392754555,7
+Low-risk patient (no CVD),0,R1 Raw,0.03199716657400131,1,ap_hi,90.0,-1.325179100036621,11
+Low-risk patient (no CVD),0,R1 Raw,0.03199716657400131,2,age,40.37234770704997,-0.9931564331054688,11
+Low-risk patient (no CVD),0,R1 Raw,0.03199716657400131,3,weight,42.0,-0.6955226063728333,11
+Low-risk patient (no CVD),0,R1 Raw,0.03199716657400131,4,ap_lo,60.0,-0.20274566113948822,11
+Low-risk patient (no CVD),0,R1 Raw,0.03199716657400131,5,cholesterol,1.0,-0.1707269251346588,11
+Low-risk patient (no CVD),0,R1 Raw,0.03199716657400131,6,active,1.0,-0.037973061203956604,11
+Low-risk patient (no CVD),0,R1 Raw,0.03199716657400131,7,height,155.0,0.030461309477686882,11
+Low-risk patient (no CVD),0,R1 Raw,0.03199716657400131,8,gluc,1.0,-0.013682154007256031,11
+Low-risk patient (no CVD),0,R1 Raw,0.03199716657400131,9,smoke,0.0,0.010880684480071068,11
+Low-risk patient (no CVD),0,R1 Raw,0.03199716657400131,10,alco,0.0,0.007111439015716314,11
+Low-risk patient (no CVD),0,R1 Raw,0.03199716657400131,11,gender,1.0,0.0007984550902619958,11
+Low-risk patient (no CVD),0,R2 Semantic,0.03425484523177147,1,csri,0.0,-1.4224469661712646,7
+Low-risk patient (no CVD),0,R2 Semantic,0.03425484523177147,2,bp_cat,0.0,-0.8697362542152405,7
+Low-risk patient (no CVD),0,R2 Semantic,0.03425484523177147,3,bmi_cat,0.0,-0.45538172125816345,7
+Low-risk patient (no CVD),0,R2 Semantic,0.03425484523177147,4,age_risk,0.0,-0.4265395998954773,7
+Low-risk patient (no CVD),0,R2 Semantic,0.03425484523177147,5,metabolic_risk,0.0,-0.12897048890590668,7
+Low-risk patient (no CVD),0,R2 Semantic,0.03425484523177147,6,gender,1.0,-0.023322565481066704,7
+Low-risk patient (no CVD),0,R2 Semantic,0.03425484523177147,7,lifestyle_risk,0.0,0.00788185279816389,7
+Borderline patient,1,R1 Raw,0.403738796710968,1,ap_hi,125.0,-0.5175853967666626,11
+Borderline patient,1,R1 Raw,0.403738796710968,2,ap_lo,90.0,0.1574098765850067,11
+Borderline patient,1,R1 Raw,0.403738796710968,3,age,55.846680355920604,0.14635451138019562,11
+Borderline patient,1,R1 Raw,0.403738796710968,4,cholesterol,1.0,-0.11264924705028534,11
+Borderline patient,1,R1 Raw,0.403738796710968,5,gluc,3.0,-0.07990068942308426,11
+Borderline patient,1,R1 Raw,0.403738796710968,6,weight,79.0,0.05664826184511185,11
+Borderline patient,1,R1 Raw,0.403738796710968,7,active,1.0,-0.0477171465754509,11
+Borderline patient,1,R1 Raw,0.403738796710968,8,smoke,0.0,0.01154960598796606,11
+Borderline patient,1,R1 Raw,0.403738796710968,9,alco,0.0,0.007574819028377533,11
+Borderline patient,1,R1 Raw,0.403738796710968,10,gender,1.0,0.00741718290373683,11
+Borderline patient,1,R1 Raw,0.403738796710968,11,height,165.0,0.0008422986720688641,11
+Borderline patient,1,R2 Semantic,0.8310319781303406,1,bp_cat,3.0,0.841353714466095,7
+Borderline patient,1,R2 Semantic,0.8310319781303406,2,csri,0.6,0.38152965903282166,7
+Borderline patient,1,R2 Semantic,0.8310319781303406,3,metabolic_risk,2.0,0.2779700458049774,7
+Borderline patient,1,R2 Semantic,0.8310319781303406,4,age_risk,2.0,0.0960024893283844,7
+Borderline patient,1,R2 Semantic,0.8310319781303406,5,lifestyle_risk,0.0,0.019875772297382355,7
+Borderline patient,1,R2 Semantic,0.8310319781303406,6,bmi_cat,2.0,-0.01808936893939972,7
+Borderline patient,1,R2 Semantic,0.8310319781303406,7,gender,1.0,0.014871438033878803,7

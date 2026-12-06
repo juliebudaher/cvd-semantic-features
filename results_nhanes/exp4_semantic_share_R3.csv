@@ -1,0 +1,8 @@
+concept,False,True,semantic_share_%
+Age,0.7383,0.1912,20.5732
+Blood pressure,0.201,0.1046,34.2259
+Body composition,0.1255,0.0628,33.3537
+Composite (CSRI),0.0,0.0558,100.0
+Lifestyle,0.1357,0.0666,32.9138
+Metabolic,0.0487,0.0175,26.3931
+Sex,0.3259,0.0,0.0
