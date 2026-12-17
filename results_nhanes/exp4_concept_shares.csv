@@ -1,0 +1,21 @@
+representation,concept,mean,std
+R1 Raw,Age,0.3048,0.0328
+R1 Raw,Blood pressure,0.2933,0.047
+R1 Raw,Body composition,0.0335,0.0095
+R1 Raw,Lifestyle,0.1407,0.0171
+R1 Raw,Metabolic,0.0788,0.0171
+R1 Raw,Sex,0.149,0.0248
+R2 Semantic,Age,0.3435,0.0482
+R2 Semantic,Blood pressure,0.1339,0.0511
+R2 Semantic,Body composition,0.0745,0.0158
+R2 Semantic,Composite (CSRI),0.1878,0.0172
+R2 Semantic,Lifestyle,0.0664,0.0187
+R2 Semantic,Metabolic,0.0234,0.013
+R2 Semantic,Sex,0.1705,0.0317
+R3 Raw+Semantic,Age,0.333,0.0234
+R3 Raw+Semantic,Blood pressure,0.2613,0.0357
+R3 Raw+Semantic,Body composition,0.0639,0.0257
+R3 Raw+Semantic,Composite (CSRI),0.0205,0.0193
+R3 Raw+Semantic,Lifestyle,0.1257,0.0228
+R3 Raw+Semantic,Metabolic,0.0763,0.0155
+R3 Raw+Semantic,Sex,0.1193,0.02

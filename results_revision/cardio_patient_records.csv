@@ -1,0 +1,4 @@
+patient,age,gender,height,weight,bmi,ap_hi,ap_lo,cholesterol,gluc,smoke,alco,active,bp_cat,bmi_cat,age_risk,metabolic_risk,lifestyle_risk,csri
+High-risk patient (CVD present),59.17316906228611,1.0,168.0,113.0,40.036848072562364,140.0,90.0,3.0,2.0,1.0,1.0,0.0,3.0,3.0,2.0,3.0,3.0,0.95
+Low-risk patient (no CVD),40.37234770704997,1.0,155.0,42.0,17.48178980228928,90.0,60.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+Borderline patient,55.846680355920604,1.0,165.0,79.0,29.017447199265384,125.0,90.0,1.0,3.0,0.0,0.0,1.0,3.0,2.0,2.0,2.0,0.0,0.6

@@ -1,0 +1,6 @@
+Step,Remaining,Removed,Positive class %
+Initial records (complete cases from nhanes_prepare.py),13294,0,
+Systolic outside 80-250 mmHg,13291,3,
+Diastolic outside 40-150 mmHg,13208,83,
+Diastolic >= systolic,13208,0,
+BMI outside 12-60,13194,14,2.2

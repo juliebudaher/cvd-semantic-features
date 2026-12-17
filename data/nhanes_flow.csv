@@ -1,0 +1,20 @@
+cycle,step,remaining
+1999_2000,"Examined, aged 40-79",2553
+1999_2000,Eligible for mortality linkage,2550
+1999_2000,No self-reported prior CVD,2179
+2001_2002,"Examined, aged 40-79",2782
+2001_2002,Eligible for mortality linkage,2779
+2001_2002,No self-reported prior CVD,2408
+2003_2004,"Examined, aged 40-79",2637
+2003_2004,Eligible for mortality linkage,2630
+2003_2004,No self-reported prior CVD,2187
+2005_2006,"Examined, aged 40-79",2576
+2005_2006,Eligible for mortality linkage,2576
+2005_2006,No self-reported prior CVD,2198
+2007_2008,"Examined, aged 40-79",3474
+2007_2008,Eligible for mortality linkage,3473
+2007_2008,No self-reported prior CVD,2965
+2009_2010,"Examined, aged 40-79",3630
+2009_2010,Eligible for mortality linkage,3621
+2009_2010,No self-reported prior CVD,3150
+all,Complete on all predictors,13294

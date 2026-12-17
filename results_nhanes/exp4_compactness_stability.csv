@@ -1,0 +1,4 @@
+representation,n_features,features_for_80pct_mean,features_for_80pct_sd,rank_stability_kendall_tau,method
+R1 Raw,12,5.6,0.4899,0.7939,SHAP
+R2 Semantic,7,4.0,0.0,0.7905,SHAP
+R3 Raw+Semantic,18,8.0,0.0,0.6863,SHAP
